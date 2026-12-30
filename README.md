@@ -4,6 +4,22 @@ A lightweight 16-bit pixel-art deep ocean theme for **T3 Code**, built on an **A
 
 ![Oceanside preview](./preview.png)
 
+## Quick Install (copy & paste in terminal)
+
+### Windows (PowerShell 5.1 & 7+)
+
+```powershell
+$t="$env:USERPROFILE\.t3\userdata\themes"; $tmp=Join-Path $env:TEMP "oceanside-t3"; Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue; git clone --depth 1 https://github.com/stillwithopeQAQ/oceanside.git $tmp; if ($LASTEXITCODE -eq 0) { New-Item -ItemType Directory -Force -Path $t | Out-Null; Copy-Item "$tmp\oceanside.json","$tmp\oceanside.png" $t -Force; Remove-Item $tmp -Recurse -Force; Write-Host "Oceanside installed! Open Settings -> Appearance and select Oceanside." }
+```
+
+### macOS / Linux (bash / zsh)
+
+```bash
+git clone --depth 1 https://github.com/stillwithopeQAQ/oceanside.git /tmp/oceanside-t3 && mkdir -p ~/.t3/userdata/themes && cp /tmp/oceanside-t3/oceanside.json /tmp/oceanside-t3/oceanside.png ~/.t3/userdata/themes/ && rm -rf /tmp/oceanside-t3 && echo "Oceanside installed! Open Settings -> Appearance and select Oceanside."
+```
+
+After running the command, open **T3 Code → Settings → Appearance** and select **Oceanside**.
+
 ## Highlights
 
 - **Deep ocean atmosphere** — Crisp pixel-art underwater rays and surface waves layered cleanly behind a transparent chat canvas.
@@ -25,7 +41,7 @@ A lightweight 16-bit pixel-art deep ocean theme for **T3 Code**, built on an **A
 | `#F38BA8` | Warm coral accent (`ilomilo`) |
 | `#E6B450` | Ayu UI accent & terminal cursor |
 
-## Installation
+## Manual Installation
 
 Because this theme includes a background image (`oceanside.png`), copy **both** files side-by-side into your T3 Code themes folder:
 

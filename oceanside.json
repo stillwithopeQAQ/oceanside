@@ -4,7 +4,7 @@
   "name": "Oceanside",
   "appearance": "dark",
   "author": "stillwithopeQAQ",
-  "description": "Deep 16-bit pixel-art ocean on an Ayu Dark/Light base with gently drifting waves, orca, hammerhead shark, jellyfish, and twinkling stars.",
+  "description": "16-bit pixel-art deep ocean on Ayu Dark/Light with waves, orca, hammerhead, jellyfish & stars. Quick install via git: github.com/stillwithopeQAQ/oceanside",
   "canvas": "#0B111A",
   "accent": "#e6b450",
   "colors": {
